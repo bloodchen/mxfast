@@ -1,0 +1,509 @@
+{
+  "version": 130,
+  "data": [
+    {
+      "category_id": 29,
+      "title": "Social Network",
+      "subapp": [
+        {
+          "app_id": 3001,
+          "appname": "Facebook",
+          "description": "",
+          "url": "https://www.facebook.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_facebook_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 29,
+          "add_times": 15263
+        },
+        {
+          "app_id": 3002,
+          "appname": "Instagram",
+          "description": "",
+          "url": "https://www.instagram.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_instagram_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 29,
+          "add_times": 13566
+        },
+        {
+          "app_id": 3003,
+          "appname": "X (Twitter)",
+          "description": "",
+          "url": "https://x.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/x_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 29,
+          "add_times": 12000
+        },
+        {
+          "app_id": 3004,
+          "appname": "TikTok",
+          "description": "",
+          "url": "https://www.tiktok.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_tiktok_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 29,
+          "add_times": 11000
+        },
+        {
+          "app_id": 3005,
+          "appname": "Reddit",
+          "description": "",
+          "url": "https://www.reddit.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_reddit_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 29,
+          "add_times": 9000
+        },
+        {
+          "app_id": 3006,
+          "appname": "LinkedIn",
+          "description": "",
+          "url": "https://www.linkedin.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_linkedin_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 29,
+          "add_times": 8000
+        },
+        {
+          "app_id": 3007,
+          "appname": "Discord",
+          "description": "",
+          "url": "https://discord.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/discord_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 29,
+          "add_times": 7000
+        },
+        {
+          "app_id": 3008,
+          "appname": "Telegram",
+          "description": "",
+          "url": "https://web.telegram.org/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/telegram_org.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 29,
+          "add_times": 6500
+        }
+      ]
+    },
+    {
+      "category_id": 30,
+      "title": "Search Engine",
+      "subapp": [
+        {
+          "app_id": 3009,
+          "appname": "Google",
+          "description": "",
+          "url": "https://www.google.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_google_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 30,
+          "add_times": 15263
+        },
+        {
+          "app_id": 3010,
+          "appname": "Bing",
+          "description": "",
+          "url": "https://www.bing.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_bing_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 30,
+          "add_times": 13566
+        },
+        {
+          "app_id": 3011,
+          "appname": "Yandex",
+          "description": "",
+          "url": "https://yandex.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/yandex_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 30,
+          "add_times": 12000
+        },
+        {
+          "app_id": 3012,
+          "appname": "DuckDuckGo",
+          "description": "",
+          "url": "https://duckduckgo.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/duckduckgo_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 30,
+          "add_times": 11000
+        },
+        {
+          "app_id": 3013,
+          "appname": "Brave Search",
+          "description": "",
+          "url": "https://search.brave.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/search_brave_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 30,
+          "add_times": 9000
+        },
+        {
+          "app_id": 3014,
+          "appname": "Perplexity",
+          "description": "",
+          "url": "https://www.perplexity.ai/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_perplexity_ai.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 30,
+          "add_times": 8000
+        }
+      ]
+    },
+    {
+      "category_id": 31,
+      "title": "TV and Video",
+      "subapp": [
+        {
+          "app_id": 3015,
+          "appname": "YouTube",
+          "description": "",
+          "url": "https://www.youtube.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_youtube_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 31,
+          "add_times": 15263
+        },
+        {
+          "app_id": 3016,
+          "appname": "Netflix",
+          "description": "",
+          "url": "https://www.netflix.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_netflix_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 31,
+          "add_times": 13566
+        },
+        {
+          "app_id": 3017,
+          "appname": "Prime Video",
+          "description": "",
+          "url": "https://www.primevideo.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_primevideo_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 31,
+          "add_times": 12000
+        },
+        {
+          "app_id": 3018,
+          "appname": "Disney+",
+          "description": "",
+          "url": "https://www.disneyplus.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_disneyplus_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 31,
+          "add_times": 11000
+        }
+      ]
+    },
+    {
+      "category_id": 32,
+      "title": "News and Media",
+      "subapp": [
+        {
+          "app_id": 3019,
+          "appname": "BBC",
+          "description": "",
+          "url": "https://www.bbc.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_bbc_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 15263
+        },
+        {
+          "app_id": 3020,
+          "appname": "CNN",
+          "description": "",
+          "url": "https://edition.cnn.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/edition_cnn_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 13566
+        },
+        {
+          "app_id": 3021,
+          "appname": "Reuters",
+          "description": "",
+          "url": "https://www.reuters.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_reuters_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 12000
+        },
+        {
+          "app_id": 3022,
+          "appname": "AP News",
+          "description": "",
+          "url": "https://apnews.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/apnews_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 11000
+        },
+        {
+          "app_id": 3023,
+          "appname": "The Guardian",
+          "description": "",
+          "url": "https://www.theguardian.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_theguardian_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 9000
+        },
+        {
+          "app_id": 3024,
+          "appname": "The New York Times",
+          "description": "",
+          "url": "https://www.nytimes.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_nytimes_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 8000
+        },
+        {
+          "app_id": 3025,
+          "appname": "The Washington Post",
+          "description": "",
+          "url": "https://www.washingtonpost.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_washingtonpost_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 7000
+        },
+        {
+          "app_id": 3026,
+          "appname": "Bloomberg",
+          "description": "",
+          "url": "https://www.bloomberg.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_bloomberg_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 6500
+        },
+        {
+          "app_id": 3027,
+          "appname": "Al Jazeera",
+          "description": "",
+          "url": "https://www.aljazeera.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_aljazeera_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 6500
+        },
+        {
+          "app_id": 3028,
+          "appname": "Yahoo News",
+          "description": "",
+          "url": "https://news.yahoo.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/news_yahoo_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 6500
+        },
+        {
+          "app_id": 3029,
+          "appname": "Google News",
+          "description": "",
+          "url": "https://news.google.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/news_google_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 6500
+        },
+        {
+          "app_id": 3030,
+          "appname": "Fox News",
+          "description": "",
+          "url": "https://www.foxnews.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_foxnews_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 6500
+        },
+        {
+          "app_id": 3031,
+          "appname": "ESPN",
+          "description": "",
+          "url": "https://www.espn.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_espn_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 32,
+          "add_times": 6500
+        }
+      ]
+    },
+    {
+      "category_id": 33,
+      "title": "Shopping",
+      "subapp": [
+        {
+          "app_id": 3032,
+          "appname": "Amazon",
+          "description": "",
+          "url": "https://www.amazon.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_amazon_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 33,
+          "add_times": 15263
+        },
+        {
+          "app_id": 3033,
+          "appname": "eBay",
+          "description": "",
+          "url": "https://www.ebay.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_ebay_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 33,
+          "add_times": 13566
+        },
+        {
+          "app_id": 3034,
+          "appname": "AliExpress",
+          "description": "",
+          "url": "https://www.aliexpress.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_aliexpress_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 33,
+          "add_times": 12000
+        },
+        {
+          "app_id": 3035,
+          "appname": "Temu",
+          "description": "",
+          "url": "https://www.temu.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/www_temu_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 33,
+          "add_times": 11000
+        }
+      ]
+    },
+    {
+      "category_id": 34,
+      "title": "Email",
+      "subapp": [
+        {
+          "app_id": 3036,
+          "appname": "Gmail",
+          "description": "",
+          "url": "https://mail.google.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/gmail_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 34,
+          "add_times": 15263
+        },
+        {
+          "app_id": 3037,
+          "appname": "Outlook",
+          "description": "",
+          "url": "https://outlook.live.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/outlook_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 34,
+          "add_times": 13566
+        },
+        {
+          "app_id": 3038,
+          "appname": "Yahoo Mail",
+          "description": "",
+          "url": "https://mail.yahoo.com/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/mail_yahoo_com.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 34,
+          "add_times": 12000
+        },
+        {
+          "app_id": 3039,
+          "appname": "Proton Mail",
+          "description": "",
+          "url": "https://mail.proton.me/",
+          "icon": "https://mxfast.maxthon.com/hot-sites/v1/icons/proton_me.png",
+          "iscommend": 0,
+          "isnew": 0,
+          "screen": "",
+          "category_id": 34,
+          "add_times": 11000
+        }
+      ]
+    }
+  ]
+}
